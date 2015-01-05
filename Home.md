@@ -1,5 +1,5 @@
 ## J59513 Print Product Labels
-Print Can Labels from four sources: 
+A single request screen is provided for a product. Pack sizes are recommended and quantities can be specified for front label, hazard back label, and carton labels. All of which print on different printers and the print stream is provided by different platforms. Print Can Labels from four sources: 
                           
 ### Bulk Work Order
 
